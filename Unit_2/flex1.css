@@ -1,0 +1,118 @@
+/* Page styling */
+/* *{
+    border: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 40px;
+} */
+
+/* Flexbox container */
+/* .container {
+    display: flex;
+    justify-content: flex-end;
+    justify-content: flex-start;
+        justify-content: flex-end;
+        justify-content: center;
+        justify-content: space-between;
+        justify-content: space-around;
+        justify-content: space-evenly;
+        align-items: flex-start;
+        align-items: flex-end;
+        align-items: center;
+        align-items: stretch;
+        align-items: baseline; 
+    flex-wrap: wrap;
+    flex-direction: column;
+    flex-flow: row wrap;
+
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border: 2px solid black;
+  
+} */
+
+/* Flex items */
+/* .box {
+  width: 100px;
+  height: 100px;
+  background-color: steelblue;
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 18px;
+} */
+*{
+    border: border-box;
+}
+/* .container{
+    height: 400px;
+    border: 2px solid red;
+    display: flex;
+    flex-direction: row;  
+    flex-direction: column;  
+    /* flex-direction: row-reverse;
+    flex-direction: column-reverse; */
+    /* if you apply flex-wrap then it will start shrink and
+     wrap the items to next line when it reaches the end of the container. */
+    /* flex-wrap: wrap;
+    flex-wrap: wrap-reverse;
+    gap: 10px;
+    row-gap: 20px;
+    column-gap: 30px; */
+    /* flex flow is nothing but the property which combines 
+    the flex-direction and flex-wrap properties into a single property. 
+    It allows you to set both the direction and 
+    wrapping behavior of flex items in one declaration. 
+    The syntax for the flex-flow property is as follows: */
+    /* flex-flow: wrap row;
+}
+     */
+
+
+     .container{
+        height: 400px;
+        border: 2px solid red;
+        display: flex;
+        flex-direction: row;
+        /* flex-direction: column;
+        flex-direction: row-reverse;
+        flex-direction: column-reverse; */
+        flex-wrap: wrap;
+        flex-wrap: wrap-reverse;
+        gap: 10px;
+        /* row-gap: 80px;
+        column-gap: 100px; */
+        justify-content: flex-start;
+        justify-content: flex-end;
+        justify-content: center;
+        justify-content: space-between;
+        justify-content: space-around;
+        justify-content: space-evenly;
+        align-items: flex-start;
+        align-items: flex-end;
+        align-items: center;
+        align-items: stretch;
+        align-items: baseline;
+        align-content: flex-start;
+        align-content: flex-end;
+        align-content: center;
+        align-content: space-between;
+     }
+
+.box{
+    border: 2px solid blue;
+    /* margin: 10px; */
+    /* only apply widhth when you apply flex-wrap: wrap; */
+    width: 80px;
+
+    
+
+}

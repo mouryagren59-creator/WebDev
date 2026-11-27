@@ -1,0 +1,36 @@
+#welcome {
+    color: red;
+    text-align: center;
+}
+
+#button {
+    background-color: plum;
+    color: black;
+    border-radius: 5px;
+    border-width: 2px;
+}
+
+#learning-btn {
+    display: inline-block;
+    background-color: turquoise;
+    text-decoration: none;
+    color: black;
+    padding: 12px 12px;
+    border-radius: 5px;
+    
+}
+
+#para {
+    text-align: right;
+    font-family: 'Courier New', Courier, monospace
+}
+
+body {
+  background-color: lightgray;
+}
+
+@media (min-width: 600px) {
+  body {
+    background-color: lightblue;
+  }
+}

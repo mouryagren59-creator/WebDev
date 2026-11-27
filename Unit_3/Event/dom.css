@@ -1,0 +1,48 @@
+/* h1{
+    color: brown;
+}
+
+h4{
+    border: 20px;
+    margin: auto;
+    width: 20px;
+    border-radius: 2px ;
+} */
+/* body{
+    background-color: blue;
+} */
+/* button{
+    color: rebeccapurple;
+    background-color:red ;
+} */
+/* .heading-class{
+    color: pink;
+    background-color: blueviolet;
+} */
+/* .heading-class{
+    color: pink;
+    background-color: blueviolet;
+} */
+
+h1{
+    color: blue;
+    background-color: yellow;
+}
+body{
+    background-color: aquamarine;
+}
+h4{
+    color:blueviolet;
+    background-color: yellow;
+}
+
+p{
+    color: black;
+    background-color: yellow;
+}
+
+button{
+    background-color: pink;
+    color: blueviolet;
+    font-size: 20px;
+}

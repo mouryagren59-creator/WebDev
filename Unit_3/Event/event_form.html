@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration 1</title>
+
+    <link rel="stylesheet" href="event_form.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Registration</h1>
+
+        <form id="studentForm">
+
+            <!-- Name -->
+            <div class="form-group">
+                <label for="name">Name</label>
+
+                <input type="text"
+                       id="name"
+                       placeholder="Enter your name">
+
+                <small id="nameError"></small>
+            </div>
+
+
+            <!-- Email -->
+            <div class="form-group">
+                <label for="email">Email</label>
+
+                <input type="text"
+                       id="email"
+                       placeholder="Enter your email">
+
+                <small id="emailError"></small>
+            </div>
+
+
+            <!-- Phone -->
+            <div class="form-group">
+                <label for="phone">Phone</label>
+
+                <input type="text"
+                       id="phone"
+                       placeholder="Enter 10 digit phone number">
+
+                <small id="phoneError"></small>
+            </div>
+
+
+            <!-- Password -->
+            <div class="form-group">
+                <label for="password">Password</label>
+
+                <input type="password"
+                       id="password"
+                       placeholder="Enter password">
+
+                <small id="passwordError"></small>
+            </div>
+
+
+            <!-- Confirm Password -->
+            <div class="form-group">
+                <label for="confirmPassword">Confirm Password</label>
+
+                <input type="password"
+                       id="confirmPassword"
+                       placeholder="Re-enter password">
+
+                <small id="confirmPasswordError"></small>
+            </div>
+
+
+            <!-- Gender -->
+            <div class="form-group">
+
+                <label>Gender</label>
+
+                <div class="radio-group">
+
+                    <label>
+                        <input type="radio"
+                               name="gender"
+                               value="Male">
+                        Male
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="gender"
+                               value="Female">
+                        Female
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="gender"
+                               value="Other">
+                        Other
+                    </label>
+
+                </div>
+
+                <small id="genderError"></small>
+
+            </div>
+
+
+            <!-- Course -->
+            <div class="form-group">
+
+                <label for="course">Course</label>
+
+                <select id="course">
+
+                    <option value="">Select Course</option>
+
+                    <option value="BTECH">BTECH</option>
+                    <option value="MTECH">MTECH</option>
+                    <option value="BCA">BCA</option>
+                    <option value="MCA">MCA</option>
+                    <option value="BSC">BSC</option>
+
+                </select>
+
+                <small id="courseError"></small>
+
+            </div>
+
+
+            <!-- Terms -->
+            <div class="form-group">
+
+                <label>
+                    <input type="checkbox" id="terms">
+                    I agree to the terms and conditions
+                </label>
+
+                <small id="termsError"></small>
+
+            </div>
+
+
+            <!-- Register Button -->
+            <button type="submit">
+                Register
+            </button>
+
+
+            <!-- Success Message -->
+            <p id="successMessage"></p>
+
+        </form>
+
+    </div>
+
+
+    <script src="event_from.js"></script>
+
+</body>
+
+</html>

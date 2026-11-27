@@ -1,0 +1,24 @@
+/* body{
+    margin: 0;
+} */
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+ }
+/* if you want to give a box with a specific width and height, you 
+    can use the following code: thats box-sizing */
+/* padding: 40px 30px ; first value is for top and bottom, second value is for left and right */
+    /* margin works to separte them bwtween to different elements */
+.box{
+    
+    width: 200px;
+    height: 200px;
+    border: 50px solid red;
+    padding: 30px 20px;
+    
+     margin: 40px;  
+     
+
+}
