@@ -1,8 +1,8 @@
-# 🚀 WebDev Learning Repository
+# Web Development and Internet Programming Learning Repository
 
 Welcome to the WebDev repository! This project is a collection of structured learning materials, practical exercises, and code examples designed to help you master modern web development technologies, including Node.js, Express, and databases.
 
-## 🛠️ How to Get Started and Run the Project
+## How to Get Started and Run the Project
 
 This project is built with Node.js and Express. To get it running on your local machine:
 
@@ -27,7 +27,7 @@ This project is built with Node.js and Express. To get it running on your local 
     ```
     (The exact file to run will depend on which module you are studying.)
 
-## 📚 Learning Structure Overview
+## Learning Structure Overview
 
 This repository is organized into distinct directories, each serving a specific pedagogical purpose:
 
@@ -50,7 +50,7 @@ This repository is organized into distinct directories, each serving a specific 
 - **`try.html` & `try.js`**:
     - **Purpose:** Simple, quick-access files for testing isolated code snippets or running small demonstrations without setting up a full project environment.
 
-## ⚙️ Project Configuration
+## Project Configuration
 
 - **`package.json` / `package-lock.json`**: These files define the project's dependencies, scripts, and environment setup.
 
