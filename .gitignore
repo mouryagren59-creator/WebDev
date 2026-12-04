@@ -2,3 +2,5 @@ node_modules/
 Middleware/.venv/
 try.html
 try.js
+package.json
+package-lock.json
